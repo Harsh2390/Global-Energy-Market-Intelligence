@@ -1,0 +1,27 @@
+event_date,event_name,event_type,impact
+2003-03-20,Iraq War begins,Conflict,Bullish oil
+2005-08-29,Hurricane Katrina,Macro,Supply disruption
+2008-07-11,WTI peaks at $147/bbl,Market,Price spike
+2008-09-15,Lehman Brothers collapse,Macro,Demand crash
+2010-09-01,OPEC holds output steady,OPEC,Neutral
+2011-02-17,Libyan Civil War starts,Conflict,Bullish oil
+2012-07-01,EU Iran oil embargo,Sanctions,Bullish oil
+2014-06-01,ISIS seizes Mosul,Conflict,Short-term spike
+2014-11-27,OPEC refuses output cut,OPEC,Bearish — price crash
+2016-01-16,Iran sanctions lifted,Sanctions,Bearish oil
+2016-11-30,OPEC+ deal: first cut,OPEC,Bullish oil
+2018-05-08,US exits Iran nuclear deal,Sanctions,Bullish oil
+2018-11-05,US Iran sanctions restored,Sanctions,Bullish oil
+2019-09-14,Saudi Aramco drone attack,Conflict,Supply shock +5%
+2020-03-08,Saudi-Russia price war,OPEC,Crash to $20
+2020-03-11,WHO declares COVID pandemic,Macro,Demand collapse
+2020-04-12,OPEC+ record 9.7M bbl cut,OPEC,Attempted floor
+2020-04-20,WTI goes negative: -$37,Market,Storage crisis
+2021-07-18,OPEC+ gradual unwind begins,OPEC,Gradual supply increase
+2021-11-26,Omicron variant detected,Macro,Demand shock
+2022-02-24,Russia invades Ukraine,Conflict,Spike to $130
+2022-03-08,US bans Russian oil imports,Sanctions,Supply tightening
+2022-10-05,OPEC+ cuts 2M bbl/day,OPEC,Bullish
+2023-04-02,OPEC+ surprise cut 1.6M,OPEC,Bullish
+2023-10-07,Hamas attacks Israel,Conflict,Middle East risk premium
+2024-01-12,US/UK strikes Yemen (Houthis),Conflict,Shipping disruption

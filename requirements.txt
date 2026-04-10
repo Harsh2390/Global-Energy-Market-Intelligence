@@ -1,0 +1,14 @@
+requests>=2.31.0
+pandas>=2.1.0
+numpy>=1.26.0
+duckdb>=0.10.0
+fredapi>=0.5.1
+wbgapi>=1.0.12
+prophet>=1.1.5
+plotly>=5.18.0
+dash>=2.14.0
+dash-bootstrap-components>=1.5.0
+python-dotenv>=1.0.0
+pyarrow>=14.0.0
+tqdm>=4.66.0
+gunicorn>=21.0.0
