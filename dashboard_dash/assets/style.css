@@ -1,0 +1,249 @@
+/* ═══════════════════════════════════════════════════════════════
+   Global Energy Intelligence — Dark Theme
+   ═══════════════════════════════════════════════════════════════ */
+
+body, html {
+    background-color: #0d1117 !important;
+    color: #e6edf3 !important;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* ── Navbar ────────────────────────────────────────────────────── */
+.navbar { background-color: #161b22 !important; border-bottom: 1px solid #30363d; }
+.navbar-brand, .nav-link { color: #e6edf3 !important; }
+.nav-link:hover  { color: #58a6ff !important; }
+.nav-link.active { color: #f5a623 !important; font-weight: 600; }
+
+/* ── Page background ───────────────────────────────────────────── */
+#page-content { background-color: #0d1117; }
+
+/* ── KPI Cards ─────────────────────────────────────────────────── */
+.card {
+    background-color: #161b22 !important;
+    border: 1px solid #30363d !important;
+    border-radius: 8px;
+    color: #e6edf3 !important;
+    transition: transform 0.15s ease, border-color 0.15s ease;
+}
+.card:hover { transform: translateY(-2px); border-color: #58a6ff !important; }
+.card-body  { background-color: transparent !important; }
+.text-muted { color: #8b949e !important; }
+
+/* ── Alerts ────────────────────────────────────────────────────── */
+.alert-warning {
+    background-color: #2d2200 !important;
+    border-color: #9e6a03 !important;
+    color: #e3b341 !important;
+}
+
+/* ══════════════════════════════════════════════════════════════
+   RANGE SLIDER — fix invisible marks
+   ══════════════════════════════════════════════════════════════ */
+
+/* The mark labels under the slider */
+.rc-slider-mark-text,
+.rc-slider-mark-text-active {
+    color: #8b949e !important;
+    font-size: 10px !important;
+}
+
+/* Track and handle */
+.rc-slider-rail   { background-color: #30363d !important; }
+.rc-slider-track  { background-color: #6e40c9 !important; }
+.rc-slider-handle {
+    border-color: #6e40c9 !important;
+    background-color: #6e40c9 !important;
+    opacity: 1 !important;
+}
+.rc-slider-handle:hover,
+.rc-slider-handle:focus,
+.rc-slider-handle-dragging {
+    border-color: #a371f7 !important;
+    box-shadow: 0 0 0 5px rgba(110, 64, 201, 0.2) !important;
+}
+
+/* The input boxes at each end of the range slider */
+.rc-slider-tooltip-inner {
+    background-color: #21262d !important;
+    color: #e6edf3 !important;
+    font-size: 10px !important;
+}
+
+/* Dash injects a text input for the slider value display */
+input[type="text"].rc-slider-tooltip-inner,
+.dash-slider-container input {
+    background-color: #21262d !important;
+    color: #e6edf3 !important;
+    border: 1px solid #30363d !important;
+}
+
+/* ══════════════════════════════════════════════════════════════
+   DROPDOWN — fix invisible text
+   ══════════════════════════════════════════════════════════════ */
+
+/* Outer container */
+.Select,
+.Select-control,
+.Select.is-focused > .Select-control,
+.Select.is-open    > .Select-control {
+    background-color: #21262d !important;
+    border-color: #30363d !important;
+    color: #e6edf3 !important;
+    border-radius: 6px !important;
+}
+
+/* The selected value text */
+.Select-value-label,
+.Select-placeholder,
+.Select-input input,
+.Select--single > .Select-control .Select-value .Select-value-label {
+    color: #e6edf3 !important;
+}
+
+/* Dropdown arrow */
+.Select-arrow { border-top-color: #8b949e !important; }
+.Select.is-open .Select-arrow { border-bottom-color: #8b949e !important; }
+
+/* The dropdown menu panel */
+.Select-menu-outer {
+    background-color: #21262d !important;
+    border: 1px solid #30363d !important;
+    border-radius: 0 0 6px 6px !important;
+    z-index: 9999 !important;
+}
+.Select-menu { background-color: #21262d !important; }
+
+/* Individual options */
+.Select-option {
+    background-color: #21262d !important;
+    color: #e6edf3 !important;
+    font-size: 12px !important;
+}
+.Select-option:hover,
+.Select-option.is-focused  { background-color: #30363d !important; color: #58a6ff !important; }
+.Select-option.is-selected { background-color: #1f3a5f !important; color: #58a6ff !important; }
+
+/* Dash's newer VirtualizedSelect / react-select v5 */
+.dash-dropdown .Select-control,
+.dash-dropdown input {
+    background-color: #21262d !important;
+    color: #e6edf3 !important;
+}
+
+/* ══════════════════════════════════════════════════════════════
+   TABLES
+   ══════════════════════════════════════════════════════════════ */
+.table             { color: #e6edf3 !important; border-color: #30363d !important; }
+.table td, .table th { border-color: #30363d !important; }
+.table-striped > tbody > tr:nth-of-type(odd)  > * { background-color: #161b22 !important; color: #e6edf3 !important; }
+.table-striped > tbody > tr:nth-of-type(even) > * { background-color: #0d1117 !important; color: #e6edf3 !important; }
+.table-hover > tbody > tr:hover > *               { background-color: #21262d !important; }
+
+/* ══════════════════════════════════════════════════════════════
+   MISC
+   ══════════════════════════════════════════════════════════════ */
+hr { border-color: #30363d !important; }
+
+/* Force all plain text inputs dark */
+input, select, textarea {
+    background-color: #21262d !important;
+    color: #e6edf3 !important;
+    border-color: #30363d !important;
+}
+
+/* ══════════════════════════════════════════════════════════════
+   SLIDER — end-cap input boxes (the white number boxes)
+   ══════════════════════════════════════════════════════════════ */
+
+/* Dash renders these as <div class="rc-slider-..."> wrapping an <input> */
+.dash-slider-container input[type="text"],
+.dash-slider-container input[type="number"],
+.dash-slider-container input,
+input.rc-slider-handle,
+.rc-slider-tooltip-inner input {
+    background-color: #21262d !important;
+    color: #e6edf3 !important;
+    border: 1px solid #30363d !important;
+    border-radius: 4px !important;
+}
+
+/* The tooltip bubble shown on drag */
+.rc-slider-tooltip-inner {
+    background-color: #21262d !important;
+    color: #e6edf3 !important;
+    border: 1px solid #30363d !important;
+    font-size: 10px !important;
+}
+.rc-slider-tooltip-arrow { border-top-color: #30363d !important; }
+
+/* Targets the actual Dash RangeSlider / Slider value boxes
+   (rendered as <input> inside a wrapper div with data-dash-* attrs) */
+div[data-dash-is-loading] input,
+.dash-slider input,
+div.rc-slider-step + input,
+input[style*="background"] {
+    background-color: #21262d !important;
+    color: #e6edf3 !important;
+    border-color: #30363d !important;
+}
+
+/* Nuclear option — all inputs on page */
+input:not([type="range"]) {
+    background-color: #21262d !important;
+    color: #e6edf3 !important;
+    border-color: #30363d !important;
+}
+
+/* ══════════════════════════════════════════════════════════════
+   DROPDOWN — the visible selected-value box
+   ══════════════════════════════════════════════════════════════ */
+
+/* Dash uses VirtualizedSelect which renders a div that looks like an input */
+.VirtualizedSelectFocusedOption { background-color: #30363d !important; color: #58a6ff !important; }
+.VirtualizedSelectSelectedOption { background-color: #1f3a5f !important; }
+.VirtualizedSelectOption { background-color: #21262d !important; color: #e6edf3 !important; }
+
+/* The selected text inside the dropdown box */
+.Select--single .Select-control,
+.Select--multi  .Select-control {
+    background-color: #21262d !important;
+    border-color: #30363d !important;
+}
+.Select--single .Select-value,
+.Select--single .Select-value-label {
+    color: #e6edf3 !important;
+}
+.Select-input > input {
+    color: #e6edf3 !important;
+    background: transparent !important;
+}
+.Select-placeholder { color: #8b949e !important; }
+
+/* Newer react-select (used in newer Dash versions) */
+[class$="-control"],
+[class*="-control "] {
+    background-color: #21262d !important;
+    border-color: #30363d !important;
+    color: #e6edf3 !important;
+}
+[class$="-singleValue"],
+[class*="-singleValue "],
+[class$="-Input"] input,
+[class$="-placeholder"] {
+    color: #e6edf3 !important;
+}
+[class$="-menu"],
+[class*="-menu "] {
+    background-color: #21262d !important;
+    border: 1px solid #30363d !important;
+}
+[class$="-option"],
+[class*="-option "] {
+    background-color: #21262d !important;
+    color: #e6edf3 !important;
+}
+[class$="-option"]:hover,
+[class*="-option "]:hover {
+    background-color: #30363d !important;
+    color: #58a6ff !important;
+}

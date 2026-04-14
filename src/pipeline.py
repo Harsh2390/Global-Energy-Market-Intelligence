@@ -74,11 +74,13 @@ def run_transform():
 
 def run_forecast():
     logger.info("━━━ PHASE 3: FORECAST ━━━")
+    logger.info("  Note: Prophet fitting takes ~30–60s per series — please wait")
     t0 = time.time()
 
     from src.forecast import prophet_model
 
     for series in ["wti", "brent", "henry_hub"]:
+        logger.info(f"  Fitting Prophet model: {series}...")
         prophet_model.run_and_store(series=series, periods=365)
 
     logger.info(f"Phase 3 complete in {time.time() - t0:.1f}s")
